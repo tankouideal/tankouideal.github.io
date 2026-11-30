@@ -1,4 +1,4 @@
-const CACHE = 'seikai2_plus-offline-v2';
+const CACHE = 'seikai2_plus-offline-v20261130';
 const FILES = ['./', './index.html', './preview.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
